@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>care4Cure | Home Nursing, Physiotherapy & Healthcare at Home</title>
+  <meta name="description" content="care4Cure provides trusted home nursing, physiotherapy, elderly care and post-operative care at your doorstep. Qualified professionals, 24/7 support." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@1,600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Preloader -->
+  <div class="preloader" id="preloader">
+    <svg class="ecg" viewBox="0 0 300 60"><polyline points="0,30 80,30 95,30 105,8 118,52 130,20 140,30 300,30" /></svg>
+    <span>care<b>4</b>Cure</span>
+  </div>
+
+  <!-- Top bar -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>🚑 24/7 Care Helpline: <a href="tel:+910000000000">+91 00000 00000</a></span>
+      <span class="hide-sm">care@care4cure.com &nbsp;|&nbsp; Serving families across India</span>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container nav">
+      <a href="#home" class="logo">
+        <span class="logo-mark"><svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M10 3h4v7h7v4h-7v7h-4v-7H3v-4h7z"/></svg></span>
+        <span class="logo-text">care<b>4</b>cure</span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <details class="nav-services"><summary>Services</summary><div class="services-menu"><a href="index.html#services">All services</a><a href="home-nursing.html">Home Nursing</a><a href="physiotherapy.html">Physiotherapy</a><a href="elderly-care.html">Elderly Care</a><a href="post-operative-care.html">Post-Operative Care</a><a href="icu-care-at-home.html">ICU Care at Home</a><a href="lab-tests-doctor-visits.html">Lab Tests &amp; Doctor Visits</a></div></details>
+        <a href="#about">Why Us</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#process">How It Works</a>
+        <a href="#testimonials">Reviews</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact" class="btn btn-primary btn-sm">Book a Visit</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <!-- Hero (looping background video) -->
+  <section class="hero" id="home">
+    <video class="hero-video" autoplay muted loop playsinline preload="auto"
+      poster="https://images.pexels.com/photos/38252281/pexels-photo-38252281.jpeg?auto=compress&cs=tinysrgb&w=1600">
+      <source src="https://videos.pexels.com/video-files/7522354/7522354-hd_1280_720_25fps.mp4" type="video/mp4" />
+    </video>
+    <div class="hero-overlay"></div>
+    <div class="container hero-grid">
+      <div class="hero-content reveal">
+        <span class="badge"><span class="live-dot"></span> Caregivers available today</span>
+        <h1>Expert <span class="typed" id="typed">Home Nursing</span><br/>at your doorstep.</h1>
+        <p class="lead">care4Cure brings qualified nurses, physiotherapists and caregivers to your home, with <em>doctor-supervised</em> care plans and round-the-clock support.</p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">Book a Free Consultation</a>
+          <a href="tel:+910000000000" class="btn btn-glass">📞 Call Now</a>
+        </div>
+        <ul class="hero-trust">
+          <li><span class="dot"></span>Verified & trained staff</li>
+          <li><span class="dot"></span>Doctor-supervised plans</li>
+          <li><span class="dot"></span>Same-day availability</li>
+        </ul>
+      </div>
+      <div class="hero-side reveal">
+        <div class="float-card fc-1">
+          <div class="fc-icon">✓</div>
+          <div><strong>Care Plan Ready</strong><small>Within 24 hours</small></div>
+        </div>
+        <div class="float-card fc-2">
+          <div class="fc-icon heart">♥</div>
+          <div><strong>4.9 / 5</strong><small>Family satisfaction</small></div>
+        </div>
+        <div class="float-card fc-3">
+          <svg class="mini-ecg" viewBox="0 0 120 30"><polyline points="0,15 35,15 42,15 48,3 55,27 61,9 66,15 120,15"/></svg>
+          <div><strong>72 bpm</strong><small>Live vitals tracking</small></div>
+        </div>
+      </div>
+    </div>
+    <svg class="hero-ecg" viewBox="0 0 1440 80" preserveAspectRatio="none"><polyline points="0,40 400,40 430,40 450,10 475,70 495,25 510,40 900,40 925,40 945,15 965,65 985,30 1000,40 1440,40"/></svg>
+    <button id="heroPause" class="btn btn-glass btn-sm hero-pause" type="button">Pause video</button>
+    <a href="#services" class="scroll-down" aria-label="Scroll down"><span></span></a>
+  </section>
+
+  <!-- Stats -->
+  <section class="stats">
+    <div class="container stats-grid">
+      <div class="stat"><h3 class="counter" data-target="5000">2k+</h3><p>Patients Cared For</p></div>
+      <div class="stat"><h3 class="counter" data-target="250">50+</h3><p>Healthcare Professionals</p></div>
+      <div class="stat"><h3 class="counter" data-target="15">15+</h3><p>Years of Experience</p></div>
+      <div class="stat"><h3><span class="counter" data-target="24">24</span>/7</h3><p>Support & Emergency Help</p></div>
+    </div>
+  </section>
+
+    <!-- Why us -->
+  <section class="section alt" id="about">
+    <div class="container about-grid">
+      <div class="about-img reveal">
+        <div class="about-collage">
+          <img class="c1" src="https://images.pexels.com/photos/34573451/pexels-photo-34573451.jpeg?auto=compress&cs=tinysrgb&w=700&h=920&fit=crop" alt="Indian doctor with stethoscope" />
+          <img class="c2" src="https://images.pexels.com/photos/19170999/pexels-photo-19170999.jpeg?auto=compress&cs=tinysrgb&w=500&h=560&fit=crop" alt="Elderly Indian woman in a saree" />
+        </div>
+        <div class="exp-badge"><strong>15+</strong><span>Years of trusted care</span></div>
+      </div>
+      <div class="about-content reveal">
+        <span class="eyebrow">Why care4Cure</span>
+        <h2>Care you can trust, <span class="script">people you'll love</span></h2>
+        <p>We combine clinical excellence with genuine warmth. Every caregiver is background-verified, professionally trained and supervised by our medical team.</p>
+        <div class="features">
+          <div class="feature"><span class="f-icon">🛡️</span><div><h4>Verified Professionals</h4><p>Strict background checks and credential verification.</p></div></div>
+          <div class="feature"><span class="f-icon">📋</span><div><h4>Personalised Care Plans</h4><p>Designed with doctors around each patient's condition.</p></div></div>
+          <div class="feature"><span class="f-icon">📱</span><div><h4>Regular Family Updates</h4><p>Daily reports on vitals, progress and medication.</p></div></div>
+          <div class="feature"><span class="f-icon">⏱️</span><div><h4>Quick Replacement</h4><p>Backup caregiver arranged without disruption to care.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Our Services</span>
+        <h2>Complete care, <span class="script">delivered with love</span></h2>
+        <p>From short-term recovery to long-term support, every service is tailored to the patient's medical needs.</p>
+      </div>
+      <div class="services-grid">
+        <a class="service-card tilt reveal" href="home-nursing.html">
+          <div class="s-img"><img src="https://images.pexels.com/photos/31499386/pexels-photo-31499386.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop" alt="Indian nurses discussing patient notes" /></div>
+          <div class="s-body"><div class="s-icon">🩺</div><h3>Home Nursing</h3>
+          <p>Registered nurses for injections, IV therapy, wound dressing, catheter care, vitals monitoring and medication management.</p>
+          <span class="link">Explore service →</span></div>
+        </a>
+        <a class="service-card tilt reveal" href="physiotherapy.html">
+          <div class="s-img"><img src="https://images.pexels.com/photos/7351823/pexels-photo-7351823.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop" alt="Indian woman doing guided mobility exercise" /></div>
+          <div class="s-body"><div class="s-icon">🦵</div><h3>Physiotherapy</h3>
+          <p>Expert physiotherapists for stroke rehab, orthopaedic recovery, back and neck pain, sports injuries and mobility training.</p>
+          <span class="link">Explore service →</span></div>
+        </a>
+        <a class="service-card tilt reveal" href="elderly-care.html">
+          <div class="s-img"><img src="https://images.pexels.com/photos/9031825/pexels-photo-9031825.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop" alt="Elderly Indian woman smiling" /></div>
+          <div class="s-body"><div class="s-icon">👵</div><h3>Elderly Care</h3>
+          <p>Compassionate attendants for daily living, hygiene, nutrition, companionship and fall prevention for senior citizens.</p>
+          <span class="link">Explore service →</span></div>
+        </a>
+        <a class="service-card tilt reveal" href="post-operative-care.html">
+          <div class="s-img"><img src="https://images.pexels.com/photos/21826918/pexels-photo-21826918.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop" alt="Patients recovering in a Kolkata hospital" /></div>
+          <div class="s-body"><div class="s-icon">🏥</div><h3>Post-Operative Care</h3>
+          <p>Structured recovery support after surgery: pain management, wound care, mobility assistance and follow-up coordination.</p>
+          <span class="link">Explore service →</span></div>
+        </a>
+        <a class="service-card tilt reveal" href="icu-care-at-home.html">
+          <div class="s-img"><img src="https://images.pexels.com/photos/35645529/pexels-photo-35645529.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop" alt="Nurse monitoring a patient" /></div>
+          <div class="s-body"><div class="s-icon">💓</div><h3>ICU Care at Home</h3>
+          <p>Critical-care trained nurses and equipment setup for ventilator, tracheostomy and bedridden patients.</p>
+          <span class="link">Explore service →</span></div>
+        </a>
+        <a class="service-card tilt reveal" href="lab-tests-doctor-visits.html">
+          <div class="s-img"><img src="https://images.pexels.com/photos/34642915/pexels-photo-34642915.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop" alt="Lab technician running tests" /></div>
+          <div class="s-body"><div class="s-icon">🧪</div><h3>Lab Tests & Doctor Visits</h3>
+          <p>Sample collection at home, doctor consultations and medical equipment on rent, all coordinated by one team.</p>
+          <span class="link">Explore service →</span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section class="section" id="gallery">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Care in Action</span>
+        <h2>Moments of <span class="script">healing & hope</span></h2>
+        <p>A look at the care, compassion and expertise our team brings into every home.</p>
+      </div>
+      <div class="filters reveal" id="filters">
+        <button class="active" data-filter="all">All</button>
+        <button data-filter="nursing">Nursing</button>
+        <button data-filter="physio">Physiotherapy</button>
+        <button data-filter="elderly">Elderly Care</button>
+        <button data-filter="doctors">Doctors</button>
+        <button data-filter="lab">Lab & Training</button>
+      </div>
+      <div class="gallery" id="galleryGrid"></div>
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <button class="lb-close" id="lbClose" aria-label="Close">×</button>
+    <button class="lb-nav lb-prev" id="lbPrev" aria-label="Previous">‹</button>
+    <figure><img id="lbImg" alt="" /><figcaption id="lbCap"></figcaption></figure>
+    <button class="lb-nav lb-next" id="lbNext" aria-label="Next">›</button>
+  </div>
+
+  <!-- Process -->
+  <section class="section alt" id="process">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">How It Works</span>
+        <h2>Getting care is <span class="script">simple</span></h2>
+      </div>
+      <div class="steps">
+        <div class="step reveal"><span class="step-num">01</span><h4>Call or Book Online</h4><p>Tell us about the patient's needs. Our care advisor responds quickly.</p></div>
+        <div class="step reveal"><span class="step-num">02</span><h4>Free Assessment</h4><p>A clinical expert assesses the patient and prepares a care plan.</p></div>
+        <div class="step reveal"><span class="step-num">03</span><h4>Caregiver Matched</h4><p>We assign the right nurse, physio or attendant for the patient.</p></div>
+        <div class="step reveal"><span class="step-num">04</span><h4>Care Begins</h4><p>Ongoing monitoring, reviews and family updates throughout.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section" id="testimonials">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Testimonials</span>
+        <h2>What families <span class="script">say about us</span></h2>
+      </div>
+      <div class="slider reveal">
+        <div class="slides" id="slides">
+          <div class="testimonial">
+            <div class="stars">★★★★★</div>
+            <p>"After my father's knee replacement, the Help2Cure physiotherapist had him walking confidently in three weeks. Professional, punctual and very kind."</p>
+            <div class="author"><span class="avatar">R</span><div><strong>Rahul S.</strong><small>Son of patient</small></div></div>
+          </div>
+          <div class="testimonial">
+            <div class="stars">★★★★★</div>
+            <p>"The nurse who cared for my mother was like family. Daily updates gave us complete peace of mind while we were at work."</p>
+            <div class="author"><span class="avatar">P</span><div><strong>Priya M.</strong><small>Daughter of patient</small></div></div>
+          </div>
+          <div class="testimonial">
+            <div class="stars">★★★★★</div>
+            <p>"They set up ICU care at home within a day. The team handled everything, from equipment to trained staff. Highly recommended."</p>
+            <div class="author"><span class="avatar">A</span><div><strong>Amit K.</strong><small>Family member</small></div></div>
+          </div>
+        </div>
+        <div class="slider-dots" id="dots"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section alt" id="faq">
+    <div class="container faq-wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">FAQ</span>
+        <h2>Frequently asked questions</h2>
+      </div>
+      <div class="faq reveal">
+        <div class="faq-item"><button class="faq-q">How quickly can a caregiver start?<span>+</span></button><div class="faq-a"><p>In most cases we can arrange a nurse or attendant within 24 hours, and often the same day for urgent needs.</p></div></div>
+        <div class="faq-item"><button class="faq-q">Are your nurses and physiotherapists qualified?<span>+</span></button><div class="faq-a"><p>Yes. All nurses hold recognised nursing qualifications, and physiotherapists hold BPT/MPT degrees. Everyone is background-verified.</p></div></div>
+        <div class="faq-item"><button class="faq-q">Can I book care for a few hours only?<span>+</span></button><div class="faq-a"><p>Absolutely. We offer per-visit, 12-hour and 24-hour care options based on the patient's needs.</p></div></div>
+        <div class="faq-item"><button class="faq-q">What if I'm not happy with the caregiver?<span>+</span></button><div class="faq-a"><p>Let us know and we'll arrange a replacement promptly, at no additional cost.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section cta" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-info reveal">
+        <span class="eyebrow light">Book a Visit</span>
+        <h2>Let's start caring for <span class="script light">your loved one</span></h2>
+        <p>Share a few details and our care advisor will call you back within 30 minutes.</p>
+        <ul class="contact-list">
+          <li><span>📞</span><a href="tel:+910000000000">+91 00000 00000</a></li>
+          <li><span>✉️</span><a href="mailto:care@help2cure.com">care@help2cure.com</a></li>
+          <li><span>📍</span>Your Address Line, City, State</li>
+        </ul>
+      </div>
+      <form class="booking-form reveal" id="bookingForm" novalidate>
+        <div class="form-row">
+          <div class="field"><label for="name">Full Name</label><input id="name" name="name" type="text" placeholder="Your name" required /></div>
+          <div class="field"><label for="phone">Phone Number</label><input id="phone" name="phone" type="tel" placeholder="10-digit mobile" required /></div>
+        </div>
+        <div class="field">
+          <label for="service">Service Required</label>
+          <select id="service" name="service" required>
+            <option value="">Select a service</option>
+            <option>Home Nursing</option><option>Physiotherapy</option><option>Elderly Care</option>
+            <option>Post-Operative Care</option><option>ICU Care at Home</option><option>Lab Tests & Doctor Visits</option>
+          </select>
+        </div>
+        <div class="field"><label for="message">Patient Details (optional)</label><textarea id="message" name="message" rows="3" placeholder="Age, condition, preferred timing..."></textarea></div>
+        <button type="submit" class="btn btn-primary btn-block">Request a Callback</button>
+        <p class="booking-note">This original form is a demonstration and does not send requests yet. Please contact Help2Cure directly to arrange care.</p>
+        <p class="form-msg" id="formMsg" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#home" class="logo light"><span class="logo-mark"><svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M10 3h4v7h7v4h-7v7h-4v-7H3v-4h7z"/></svg></span><span class="logo-text">Help<b>2</b>Cure</span></a>
+        <p>Professional home nursing, physiotherapy and healthcare services, delivered with compassion.</p>
+      </div>
+      <div><h5>Services</h5><a href="home-nursing.html">Home Nursing</a><a href="physiotherapy.html">Physiotherapy</a><a href="elderly-care.html">Elderly Care</a><a href="post-operative-care.html">Post-Operative Care</a><a href="icu-care-at-home.html">ICU Care at Home</a><a href="lab-tests-doctor-visits.html">Lab Tests &amp; Doctor Visits</a></div>
+      <div><h5>Company</h5><a href="#about">Why Us</a><a href="#gallery">Gallery</a><a href="#process">How It Works</a><a href="#faq">FAQ</a></div>
+      <div><h5>Contact</h5><a href="tel:+910000000000">+91 00000 00000</a><a href="mailto:care@help2cure.com">care@help2cure.com</a><span>Open 24/7</span></div>
+    </div>
+    <div class="container footer-bottom">© <span id="year"></span> Help2Cure. All rights reserved.</div>
+  </footer>
+
+  <a href="tel:+910000000000" class="call-fab" aria-label="Call Help2Cure">📞</a>
+<script src="script.js" defer></script>  
+</body>
+</html>
